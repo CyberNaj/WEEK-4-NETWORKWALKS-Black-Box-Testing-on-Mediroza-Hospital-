@@ -62,6 +62,7 @@ MILESTONE 3: DEEP RECONNAISSANCE 
 At this point I was told to get some more private information on the hospital website, so I opened a cmd terminal in the documents that have now been unlocked and I used this command 'exiftool report3_open.pdf ' to know if some information was moved or where they are located. This led me to the /old file from the roborts.txt previously. Searched https://medirozahospital.com/old/ and it loaded up the back end information and the hidden server.
 
 This information can also be copied and saved on my personal device and fine-tuned to be sold to bad actors.
+
 CONCLUSION
 The overall vulnerability of the system is very high to bad actors!! This assessment found a complete attack chain from the login page to highly sensitive internal data. No sophisticated tools or knowledge were required. All vulnerabilities found in this report are well-known and have well-established fixes. I recommend the client address all Critical and High findings immediately before the system is used to store or serve real patient data.
 
